@@ -186,6 +186,7 @@ tap:
   - ldap
   - radius
   - diameter
+  - postgresql
   - udp-flow
   - tcp-flow
   portMapping:
@@ -204,6 +205,8 @@ tap:
     - 389
     diameter:
     - 3868
+    postgresql:
+    - 5432
   customMacros:
     https: tls and (http or http2)
   metrics:
