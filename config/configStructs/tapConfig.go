@@ -273,12 +273,13 @@ type PcapDumpConfig struct {
 }
 
 type PortMapping struct {
-	HTTP     []uint16 `yaml:"http" json:"http"`
-	AMQP     []uint16 `yaml:"amqp" json:"amqp"`
-	KAFKA    []uint16 `yaml:"kafka" json:"kafka"`
-	REDIS    []uint16 `yaml:"redis" json:"redis"`
-	LDAP     []uint16 `yaml:"ldap" json:"ldap"`
-	DIAMETER []uint16 `yaml:"diameter" json:"diameter"`
+	HTTP       []uint16 `yaml:"http" json:"http"`
+	AMQP       []uint16 `yaml:"amqp" json:"amqp"`
+	KAFKA      []uint16 `yaml:"kafka" json:"kafka"`
+	REDIS      []uint16 `yaml:"redis" json:"redis"`
+	LDAP       []uint16 `yaml:"ldap" json:"ldap"`
+	DIAMETER   []uint16 `yaml:"diameter" json:"diameter"`
+	POSTGRESQL []uint16 `yaml:"postgresql" json:"postgresql"`
 }
 
 type SecurityContextConfig struct {
